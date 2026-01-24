@@ -5,8 +5,9 @@ I build high-performance web applications using modern architecture (Next.js 15,
 
 ---
 
-## 🚀 Featured Production App
-### 🎬 [Best 100 Movies](https://best100movies.vercel.app/)
+## 🚀 Featured Projects
+
+### 🎬 1. [Best 100 Movies](https://best100movies.vercel.app/)
 > *A Next.js 15 Streaming Platform with 100/100 Lighthouse Performance.*
 
 **The Tech:** Next.js 15 (App Router) • Sanity (Headless CMS) • ISR Caching • Node.js ETL Pipeline.
@@ -18,6 +19,21 @@ I build high-performance web applications using modern architecture (Next.js 15,
 | **Dynamic SEO** | Server-side metadata generation for 100+ dynamic movie pages. |
 
 [**🔴 View Live App**](https://best100movies.vercel.app/) | [**💻 View Source Code**](https://github.com/RaviBuilds/best100movies)
+
+<br/>
+
+### 🏨 2. [NextInn - Hotel Booking](https://next-inn.vercel.app/)
+> *A Full-Stack MERN Booking Platform with Role-Based Access Control.*
+
+**The Tech:** React.js • Express.js • MongoDB • Railway (Backend) • Vercel (Frontend).
+
+| Feature | Engineering Challenge Solved |
+| :--- | :--- |
+| **Role-Based Auth** | Engineered distinct flows for Users vs. Admins using secure JWT authentication. |
+| **Admin CMS** | Built a protected Admin Dashboard to manage room inventory and view booking status. |
+| **Cloud Architecture** | Decoupled deployment: Frontend on Vercel (Edge) and Backend on Railway (Node.js runtime). |
+
+[**🔴 View Live App**](https://next-inn.vercel.app/) | [**💻 View Source Code**](https://github.com/RaviBuilds/nextInn)
 
 ---
 
@@ -43,7 +59,7 @@ I build high-performance web applications using modern architecture (Next.js 15,
 
 ## 📈 Engineering Stats
 <p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&title_color=ff0000&icon_color=ff0000&text_color=999&bg_color=0d1117" alt="Ravi's Github Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=RaviBuilds&show_icons=true&hide_border=true&title_color=ff0000&icon_color=ff0000&text_color=999&bg_color=0d1117" alt="Ravi's Github Stats" />
 </p>
 
 ---
@@ -58,8 +74,8 @@ I document my engineering journey and architecture decisions at **[Blogspage.com
 ---
 
 ### 📫 Connect with me
-* **Portfolio:** [Upwork Profile](https://www.upwork.com/freelancers/~01380090aa8eb308b8) [Portfolio](https://me.blogspage.com/)
+* **Portfolio:** [Upwork Profile](https://www.upwork.com/freelancers/~01380090aa8eb308b8) • [Personal Portfolio](https://me.blogspage.com/)
 * **X (Twitter):** [@ravindra5k](https://twitter.com/ravindra5k)
-* **Email:** [write2ravi14@gmail.com]
+* **Email:** [write2ravi14@gmail.com](mailto:write2ravi14@gmail.com)
 
-![Snake animation](https://github-readme-snake.vercel.app/api?username=YOUR_USERNAME&color_snake=ff0000&color_dots=161b22&color_dot=30363d&bg_color=0d1117)
+![Snake animation](https://github-readme-snake.vercel.app/api?username=RaviBuilds&color_snake=ff0000&color_dots=161b22&color_dot=30363d&bg_color=0d1117)
