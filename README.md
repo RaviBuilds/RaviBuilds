@@ -31,7 +31,7 @@ I build high-performance web applications using modern architecture (Next.js 15,
 | :--- | :--- |
 | **Role-Based Auth** | Engineered distinct flows for Users vs. Admins using secure JWT authentication. |
 | **Admin CMS** | Built a protected Admin Dashboard to manage room inventory and view booking status. |
-| **Cloud Architecture** | Decoupled deployment: Frontend on Vercel (Edge) and Backend on Railway (Node.js runtime). |
+| **Cloud Architecture** | Decoupled deployment: Frontend on Vercel (Edge) and Backend on Railway (Node.js runtime).  |
 
 [**🔴 View Live App**](https://next-inn.vercel.app/) | [**💻 View Source Code**](https://github.com/RaviBuilds/nextInn)
 
