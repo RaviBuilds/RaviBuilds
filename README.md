@@ -7,7 +7,22 @@ I build high-performance web applications using modern architecture (Next.js 15,
 
 ## 🚀 Featured Projects
 
-### 🎬 1. [Best 100 Movies](https://best100movies.vercel.app/)
+### 🤖 1. [Phixl AI - Photo Restoration SaaS](https://phixl.online/)
+> *A Production-Ready AI SaaS with a 100/100 Lighthouse Performance Score.*
+
+**The Tech:** Next.js 15 (App Router) • Supabase (Auth/DB) • Replicate (AI APIs) • Payment Gateway • Vercel.
+
+| Feature | Engineering Challenge Solved |
+| :--- | :--- |
+| **AI Orchestration** | Engineered a seamless pipeline using third-party AI models for artifact-free image restoration. |
+| **SaaS Architecture** | Integrated Supabase for secure database management and implemented a pay-as-you-go credit billing system. |
+| **Extreme Optimization** | Achieved a 0.3s First Contentful Paint (FCP) and perfect 100/100 Lighthouse scores via strict React Server Components and dynamic loading. |
+
+[**🔴 View Live App**](https://phixl.online/) | [**💻 View Source Code**](https://github.com/RaviBuilds/phixl)
+
+<br/>
+
+### 🎬 2. [Best 100 Movies](https://best100movies.vercel.app/)
 > *A Next.js 15 Streaming Platform with 100/100 Lighthouse Performance.*
 
 **The Tech:** Next.js 15 (App Router) • Sanity (Headless CMS) • ISR Caching • Node.js ETL Pipeline.
@@ -22,7 +37,7 @@ I build high-performance web applications using modern architecture (Next.js 15,
 
 <br/>
 
-### 🏨 2. [NextInn - Hotel Booking](https://next-inn.vercel.app/)
+### 🏨 3. [NextInn - Hotel Booking](https://next-inn.vercel.app/)
 > *A Full-Stack MERN Booking Platform with Role-Based Access Control.*
 
 **The Tech:** React.js • Express.js • MongoDB • Railway (Backend) • Vercel (Frontend).
@@ -51,9 +66,9 @@ I build high-performance web applications using modern architecture (Next.js 15,
 **Backend, Data & Auth:**
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express&logoColor=white)
+![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
 ![Sanity](https://img.shields.io/badge/-Sanity.io-F03E2F?style=flat&logo=sanity&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Authentication](https://img.shields.io/badge/-NextAuth.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 
 ---
 
