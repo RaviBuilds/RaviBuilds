@@ -1,13 +1,29 @@
 # Hi there, I'm Ravi! 👋
 
-### 👨‍💻 Full Stack Developer & React, Next.js Specialist
-I build high-performance web applications using modern architecture (Next.js 15, React Server Components) and automated data pipelines. Transitioned from leadership roles to engineering with a focus on **shipping production-grade software**.
+### 👨‍💻 Full-Stack Architect & Next.js Specialist
+I architect and build high-performance, enterprise-grade web applications using modern infrastructure (Next.js App Router, React Server Components) and scalable data pipelines. Transitioned from 10 years of leadership into engineering, I bring a rare focus on **business logic, system architecture, and shipping production-ready software**. 
+
+🏆 **Upwork Top Rated | 100% Job Success Score**
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Engineering Projects
 
-### 🤖 1. [Phixl AI - Photo Restoration SaaS](https://phixl.online/)
+### 🥗 1. ArogyaDiet - Enterprise Meal Delivery & Logistics SaaS
+> *A massive Modular Monolith platform featuring 3 distinct isolated portals (Customer, Rider PWA, and Executive Admin).*
+
+**The Tech:** Next.js 15 • Supabase (PostgreSQL, Auth, RLS) • Capacitor (Mobile APK) • Recharts • Tailwind CSS.
+
+| Feature | Engineering Challenge Solved |
+| :--- | :--- |
+| **Modular Monolith Architecture** | Engineered secure subdomain routing mapped to strict database roles (Customer, Rider, Master) ensuring zero cross-portal bundle bleed and strict Row Level Security (RLS). |
+| **Executive BI Engine** | Designed a server-side aggregated Business Intelligence command center. Built chronological reporting engines (WoW/MoM/YoY) to visualize gross revenue, kitchen load, and Pincode logistics without client-side data bloat. |
+| **Mobile-First Performance** | Optimized the Rider PWA for low-end 3G devices by eliminating Server Data Waterfalls via `Promise.all`, deduplicating auth queries via `React.cache()`, and dynamically lazy-loading heavy SDKs. |
+
+*(Private Enterprise Repository - Built for Production)*
+<br/>
+
+### 🤖 2. [Phixl AI - Photo Restoration SaaS](https://phixl.online/)
 > *A Production-Ready AI SaaS with a 100/100 Lighthouse Performance Score.*
 
 **The Tech:** Next.js 15 (App Router) • Supabase (Auth/DB) • Replicate (AI APIs) • Payment Gateway • Vercel.
@@ -19,10 +35,9 @@ I build high-performance web applications using modern architecture (Next.js 15,
 | **Extreme Optimization** | Achieved a 0.3s First Contentful Paint (FCP) and perfect 100/100 Lighthouse scores via strict React Server Components and dynamic loading. |
 
 [**🔴 View Live App**](https://phixl.online/) | [**💻 View Source Code**](https://github.com/RaviBuilds/phixl)
-
 <br/>
 
-### 🎬 2. [Best 100 Movies](https://best100movies.vercel.app/)
+### 🎬 3. [Best 100 Movies](https://best100movies.vercel.app/)
 > *A Next.js 15 Streaming Platform with 100/100 Lighthouse Performance.*
 
 **The Tech:** Next.js 15 (App Router) • Sanity (Headless CMS) • ISR Caching • Node.js ETL Pipeline.
@@ -34,13 +49,12 @@ I build high-performance web applications using modern architecture (Next.js 15,
 | **Dynamic SEO** | Server-side metadata generation for 100+ dynamic movie pages. |
 
 [**🔴 View Live App**](https://best100movies.vercel.app/) | [**💻 View Source Code**](https://github.com/RaviBuilds/best100movies)
-
 <br/>
 
-### 🏨 3. [NextInn - Hotel Booking](https://next-inn.vercel.app/)
+### 🏨 4. [NextInn - Hotel Booking](https://next-inn.vercel.app/)
 > *A Full-Stack MERN Booking Platform with Role-Based Access Control.*
 
-**The Tech:** React.js • Express.js • MongoDB • Railway (Backend) • Vercel (Frontend).
+**The Tech:** React.js • Express.js • MongoDB • Railway • Vercel.
 
 | Feature | Engineering Challenge Solved |
 | :--- | :--- |
@@ -52,21 +66,20 @@ I build high-performance web applications using modern architecture (Next.js 15,
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack & Architecture
 
-**Frontend & Design:**
+**Frontend & Mobile:**
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/-Next.js_15-000000?style=flat&logo=next.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
 ![shadcn/ui](https://img.shields.io/badge/-shadcn%2Fui-000000?style=flat&logo=shadcn/ui&logoColor=white)
-![GSAP](https://img.shields.io/badge/-GSAP-88CE02?style=flat&logo=greensock&logoColor=white)
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![Capacitor](https://img.shields.io/badge/-Capacitor-119EFF?style=flat&logo=capacitor&logoColor=white)
 
-**Backend, Data & Auth:**
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express&logoColor=white)
+**Backend, Data & Cloud:**
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Sanity](https://img.shields.io/badge/-Sanity.io-F03E2F?style=flat&logo=sanity&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 
