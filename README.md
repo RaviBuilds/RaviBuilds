@@ -3,7 +3,6 @@
 ### 👨‍💻 Full-Stack Architect & Next.js Specialist
 I architect and build high-performance, enterprise-grade web applications using modern infrastructure (Next.js App Router, React Server Components) and scalable data pipelines. Transitioned from 10 years of leadership into engineering, I bring a rare focus on **business logic, system architecture, and shipping production-ready software**. 
 
-🏆 **Upwork Top Rated | 100% Job Success Score**
 
 ---
 
