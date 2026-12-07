@@ -101,7 +101,7 @@ I document my engineering journey and architecture decisions at **[Blogspage.com
 ---
 
 ### 📫 Connect with me
-* **Portfolio:** [Upwork Profile](https://www.upwork.com/freelancers/~01380090aa8eb308b8) • [Personal Portfolio](https://me.blogspage.com/)
+* **Portfolio:** [Upwork Profile](https://www.upwork.com/freelancers/~01380090aa8eb308b8) • [Business Website](https://blogspage.com/)
 * **X (Twitter):** [@ravindra5k](https://twitter.com/ravindra5k)
 * **Email:** [write2ravi14@gmail.com](mailto:write2ravi14@gmail.com)
 
